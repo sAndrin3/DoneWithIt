@@ -24,6 +24,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b3a748fe-7ab6-4977-b1c3-4bb2ad9d72a6"
+      }
+    },
+    "owner": "superdomestique",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/b3a748fe-7ab6-4977-b1c3-4bb2ad9d72a6"
     }
   }
 }
