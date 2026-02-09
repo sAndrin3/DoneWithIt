@@ -1,23 +1,8 @@
-import {StyleSheet, SafeAreaView, Button, StatusBar, Platform} from 'react-native';
+import ViewImageScreen from "./app/screens/ViewImageScreen";
 
 export default function App() {
 
   return (
-    <SafeAreaView style={styles.container}>
-      <Button
-          title="Click Me!"
-          onPress={() => console.log('button press')}
-      />
-    </SafeAreaView>
+        <ViewImageScreen />
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    paddingTop: Platform.OS === "android" ? StatusBar.currentHeight : 0,
-    // alignItems: 'center',
-    // justifyContent: 'center',
-  },
-});
